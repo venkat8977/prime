@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Variable files
+*.tfvars
+
+# SSH Keys
+*.pem
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
